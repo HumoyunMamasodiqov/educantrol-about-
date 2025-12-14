@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educantrol - O'quv markazingizni tartibga solamiz</title>
+    <link rel="icon" href="logo.png">
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#f1f5f9'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .logo-font { font-family: 'Montserrat', cursive; }
+        .ri::before { font-family: 'remixicon' !important; }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <img class="w-10 h-10" src="logo.png" alt="Educantrol logo">
+                <span class="logo-font  text-2xl text-primary font-bold">Educantrol</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#muammo" class="text-gray-600 hover:text-primary transition-colors">Muammo</a>
+                <a href="#yechim" class="text-gray-600 hover:text-primary transition-colors">Yechim</a>
+                <a href="#demo" class="text-gray-600 hover:text-primary transition-colors">Demo</a>
+                <a href="#aloqa" class="text-gray-600 hover:text-primary transition-colors">Aloqa</a>
+            </nav>
+            <button id="demoBtnHeader" class="bg-primary text-white px-6 py-2 rounded-button hover:bg-blue-700 transition-colors">
+                Bepul demo
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-20 bg-gradient-to-br from-blue-50 to-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+                O'quv markazingizni<br>
+                <span class="text-primary">tartibga solamiz</span>
+            </h1>
+            <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+                Xodimlar nazorati, topshiriqlar, jarima va hisobotlar — barchasi bitta tizimda
+            </p>
+            <button id="demoBtnHero" class="bg-primary text-white px-8 py-4 text-lg font-semibold rounded-button hover:bg-blue-700 transition-colors mb-12">
+                Bepul demo olish
+            </button>
+            <div class="relative max-w-4xl mx-auto">
+                <img src="https://readdy.ai/api/search-image?query=Modern%20educational%20management%20dashboard%20interface%2C%20clean%20UI%20design%2C%20charts%20and%20analytics%2C%20professional%20software%20interface%2C%20blue%20and%20white%20color%20scheme%2C%20high%20quality%2C%20detailed&width=800&height=500&seq=hero1&orientation=landscape" 
+                     alt="Educantrol Dashboard" 
+                     class="w-full h-auto rounded-xl shadow-2xl object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Muammo Section -->
+    <section id="muammo" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Sizning o'quv markazingizda ham shunday muammolar bormi?
+                </h2>
+                <p class="text-xl text-gray-600">Har kuni duch keladigan asosiy muammolar</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-red-50 p-6 rounded-xl border border-red-100">
+                    <div class="w-16 h-16 bg-red-100 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri ri-user-unfollow-line text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">O'qituvchilar nazoratsiz</h3>
+                    <p class="text-gray-600">Dars vaqtlari va sifatini nazorat qilish qiyin</p>
+                </div>
+                <div class="bg-orange-50 p-6 rounded-xl border border-orange-100">
+                    <div class="w-16 h-16 bg-orange-100 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri ri-file-list-line text-2xl text-orange-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Hisobotlar tartibsiz</h3>
+                    <p class="text-gray-600">Qog'oz hisobotlar va noaniq ma'lumotlar</p>
+                </div>
+                <div class="bg-red-50 p-6 rounded-xl border border-red-100">
+                    <div class="w-16 h-16 bg-red-100 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri ri-money-dollar-circle-line text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Daromad yo'qoladi</h3>
+                    <p class="text-gray-600">Nazorat yo'qligi tufayli moliyaviy yo'qotishlar</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100">
+                    <div class="w-16 h-16 bg-gray-100 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri ri-time-line text-2xl text-gray-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Qo'lda tekshirish</h3>
+                    <p class="text-gray-600">Direktor hamma narsani shaxsan nazorat qiladi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yechim Section -->
+    <section id="yechim" class="py-20 bg-secondary">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Educantrol bilan barcha muammolarni hal qiling
+                </h2>
+                <p class="text-xl text-gray-600">Zamonaviy texnologiya yordamida to'liq nazorat</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri ri-user-settings-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Xodimlar nazorati</h3>
+                    <p class="text-gray-600">Real vaqtda xodimlar faoliyatini kuzatish</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="w-16 h-16 bg-green-100 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri ri-task-line text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Topshiriq tizimi</h3>
+                    <p class="text-gray-600">Avtomatik topshiriqlar va jarima tizimi</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="w-16 h-16 bg-purple-100 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri ri-file-chart-line text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Avtomatik hisobotlar</h3>
+                    <p class="text-gray-600">Kunlik va oylik hisobotlar avtomatik tuziladi</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="w-16 h-16 bg-orange-100 rounded-xl flex items-center justify-center mb-4">
+                        <i class="ri ri-bar-chart-line text-2xl text-orange-600"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Raqamli natijalar</h3>
+                    <p class="text-gray-600">Barcha natijalar raqamlar va grafiklar bilan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hisobot Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+                        Direktor uchun qulay dashboard
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="ri ri-calendar-line text-xl text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-1">Kunlik / Oylik hisobotlar</h3>
+                                <p class="text-gray-600">Har kuni va har oy avtomatik hisobotlar olasiz</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="ri ri-pie-chart-line text-xl text-green-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-1">Grafik va statistika</h3>
+                                <p class="text-gray-600">Vizual grafiklar orqali tushunish oson</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="ri ri-dashboard-line text-xl text-purple-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-semibold text-gray-900 mb-1">Boshqaruv paneli</h3>
+                                <p class="text-gray-600">Barcha ma'lumotlar bitta ekranda</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20analytics%20dashboard%20with%20charts%2C%20graphs%2C%20statistics%2C%20modern%20UI%20design%2C%20blue%20color%20scheme%2C%20educational%20data%20visualization%2C%20clean%20interface%2C%20high%20quality&width=600&height=400&seq=dashboard1&orientation=landscape" 
+                         alt="Dashboard" 
+                         class="w-full h-auto rounded-xl shadow-lg object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="py-20 bg-gradient-to-br from-primary to-blue-700 text-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                Qanday ishlashini 3 qadamda ko'ring
+            </h2>
+            <p class="text-xl text-blue-100 mb-12">Oddiy va tez o'rnatish jarayoni</p>
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white/10 backdrop-blur-sm p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold">1</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Ro'yxatdan o'ting</h3>
+                    <p class="text-blue-100">Tizimga kirib, o'quv markazingiz ma'lumotlarini kiriting</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold">2</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Xodimlarni qo'shing</h3>
+                    <p class="text-blue-100">O'qituvchi va boshqa xodimlarni tizimga qo'shing</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold">3</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Nazorat qiling</h3>
+                    <p class="text-blue-100">Real vaqtda barcha jarayonlarni kuzatib boring</p>
+                </div>
+            </div>
+            <button id="demoBtnSection" class="bg-white text-primary px-8 py-4 text-lg font-semibold rounded-button hover:bg-gray-100 transition-colors">
+                Demo ko'rish
+            </button>
+        </div>
+    </section>
+
+    <!-- Fikrlar Section -->
+    <section class="py-20 bg-secondary">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Mijozlarimiz fikri
+                </h2>
+                <p class="text-xl text-gray-600">O'quv markaz egalarining sharhlari</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-3">
+                            <span class="text-blue-600 font-bold text-lg">A</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Aziz Karimov</h4>
+                            <p class="text-sm text-gray-600">"Intellekt" o'quv markazi</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Educantrol tufayli xodimlarni nazorat qilish juda osonlashdi. Endi har bir o'qituvchining ishini real vaqtda ko'raman."</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-3">
+                            <span class="text-green-600 font-bold text-lg">D</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Dilnoza Rahimova</h4>
+                            <p class="text-sm text-gray-600">"Bilim" ta'lim markazi</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Hisobotlar avtomatik tuziladi, vaqtim ko'p tejaldi. Daromadim ham 25% ga oshdi."</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mr-3">
+                            <span class="text-purple-600 font-bold text-lg">B</span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900">Bobur Toshmatov</h4>
+                            <p class="text-sm text-gray-600">"Zamonaviy ta'lim" markazi</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Eng yaxshi investitsiya edi. Tizim o'zi hamma narsani boshqaradi, men faqat natijalarni ko'raman."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aloqa Section -->
+    <section id="aloqa" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Bog'laning va bepul demo oling
+                </h2>
+                <p class="text-xl text-gray-600">Savollaringiz bormi? Biz javob beramiz</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <div class="space-y-6">
+
+<a class="flex items-center space-x-4" href="https://t.me/educantrol">
+
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center">
+                                <i class="ri ri-telegram-line text-xl text-primary"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Telegram</h3>
+                                <a href="https://t.me/educantrol" target="_blank" class="text-primary hover:underline">@educantrol</a>
+                            </div>
+                        </div>
+                    </a>
+                        <a class="flex items-center space-x-4" href="https://www.instagram.com/educantrol/">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center">
+                                <i class="ri ri-instagram-line text-xl text-red-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Instagram</h3>
+                                <span class="text-blue-700">@educantrol</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a class="flex items-center space-x-4" href="+998333013336">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
+                                <i class="ri ri-phone-line text-xl text-green-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900">Telefon</h3>
+                                <a href="tel:+998333013336" class="text-primary hover:underline">+998 33 301 33 36</a>
+                            </div>
+                        </div>
+                    </div></a>
+                </div>
+                <div>
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <input type="text" id="name" placeholder="Ismingiz" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                        </div>
+                        <div>
+                            <input type="tel" id="phone" placeholder="Telefon raqamingiz" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                        </div>
+                        <div>
+                            <textarea id="message" placeholder="Xabaringiz" rows="4" 
+                                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white py-3 rounded-button font-semibold hover:bg-blue-700 transition-colors">
+                            Xabar yuborish
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center gap-2 mb-2">
+                        <img class="w-8 h-8" src="logo.png" alt="Educantrol logo">
+                        <span class="logo-font text-2xl font-bold">Educantrol</span>
+                    </div>
+                    <p class="text-gray-400">O'quv markazingizni tartibga solamiz</p>
+                    <p class="text-gray-400 text-sm mt-2">© 2025 Educantrol. Barcha huquqlar himoyalangan.</p>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="https://t.me/educantrol" target="_blank" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="ri ri-telegram-line text-xl"></i>
+                    </a>
+                    <a href="https://www.instagram.com/educantrol/   ">
+                        <i class="ri ri-instagram-line text-xl"></i>
+                    </a>
+                    <a href="tel:+998333013336" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="ri ri-phone-line text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Smooth scrolling
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth scroll for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        const headerHeight = 80;
+                        const targetPosition = targetElement.offsetTop - headerHeight;
+                        
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // Demo modal buttons
+            const demoButtons = [
+                document.getElementById('demoBtnHeader'),
+                document.getElementById('demoBtnHero'),
+                document.getElementById('demoBtnSection')
+            ];
+
+            demoButtons.forEach(button => {
+                if (button) {
+                    button.addEventListener('click', showDemoModal);
+                }
+            });
+
+            // Form submission
+            document.getElementById('contactForm').addEventListener('submit', handleFormSubmit);
+        });
+
+        function showDemoModal() {
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 bg-black/50 flex items-center justify-center z-50';
+            modal.innerHTML = `
+                <div class="bg-white p-8 rounded-xl max-w-md mx-4">
+                    <h3 class="text-xl font-semibold mb-4">Demo so'rovi</h3>
+                    <p class="text-gray-600 mb-6">Telegram orqali bog'laning yoki telefon qiling:</p>
+                    <div class="space-y-3">
+                        <a href="https://t.me/educantrol" target="_blank" class="block w-full bg-primary text-white text-center py-3 rounded-lg hover:bg-blue-700 transition-colors">
+                            Telegram orqali
+                        </a>
+                        <a href="tel:+998333013336" class="block w-full bg-green-500 text-white text-center py-3 rounded-lg hover:bg-green-600 transition-colors">
+                            Qo'ng'iroq qilish
+                        </a>
+                    </div>
+                    <button onclick="this.closest('.fixed').remove()" class="mt-4 w-full border border-gray-300 py-2 rounded-lg hover:bg-gray-50 transition-colors">
+                        Yopish
+                    </button>
+                </div>
+            `;
+            document.body.appendChild(modal);
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const message = document.getElementById('message').value.trim();
+            
+            if (!name || !phone) {
+                showNotification('Iltimos, ism va telefon raqamni kiriting', 'error');
+                return;
+            }
+            
+            // Bu yerda sizning haqiqiy BOT_TOKEN va CHAT_ID ni qo'yishingiz kerak
+            const BOT_TOKEN = "8512152087:AAE7OXeb97FhZmlRBCyHTIf8ADLz9HPenqo";
+            const CHAT_ID = "8352638044";
+            
+            const text = `📩 *Educantrol | Yangi demo so'rovi*\n\n👤 Ism: ${name}\n📞 Telefon: ${phone}\n💬 Xabar: ${message || "Kiritilmadi"}\n🌐 Manba: Landing page`;
+            
+            fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    chat_id: CHAT_ID,
+                    text: text,
+                    parse_mode: "Markdown"
+                })
+            })
+            .then(response => {
+                if (response.ok) {
+                    showNotification('Xabaringiz yuborildi! Tez orada bog\'lanamiz.', 'success');
+                    document.getElementById('contactForm').reset();
+                } else {
+                    showNotification('Xabar yuborishda xatolik bo\'ldi', 'error');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                showNotification('Internet yoki Telegram bot bilan muammo', 'error');
+            });
+        }
+
+        function showNotification(message, type = 'success') {
+            // Remove existing notification if any
+            const existingNotification = document.querySelector('.notification');
+            if (existingNotification) {
+                existingNotification.remove();
+            }
+            
+            const notification = document.createElement('div');
+            notification.className = `notification fixed top-4 right-4 px-6 py-3 rounded-lg shadow-lg z-50 transition-all duration-300 ${type === 'success' ? 'bg-green-500 text-white' : 'bg-red-500 text-white'}`;
+            notification.innerText = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.opacity = '0';
+                setTimeout(() => {
+                    if (notification.parentNode) {
+                        notification.remove();
+                    }
+                }, 300);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
